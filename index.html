@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <button class="nav-btn" id="navCrear">Crear</button>
+        <button class="nav-btn" id="navDiario">Desafío Diario</button>
+        <button class="nav-btn" id="navUnirme">Unirme</button>
+    </nav>
+    <div class="container">
+        <h1>Ice Cream Guessing Game</h1>
+        
+        <!-- Página: Crear -->
+        <section id="pageCrear">
+            <div id="flavorSetup">
+                <label for="numFlavors">¿Cuántos sabores quieres?</label>
+                <input type="number" id="numFlavors" min="1" max="10" value="3">
+                <button id="setNumFlavorsBtn">Continuar</button>
+                <div id="flavorNamesInputs"></div>
+                <button id="createChallengeBtn" style="display:none;">Crear Challenge</button>
+            </div>
+            <div id="challengeIdDisplay" class="challenge-id"></div>
+        </section>
+
+        <!-- Página: Desafío Diario -->
+        <section id="pageDiario" style="display:none;">
+            <h2>Desafío Diario</h2>
+            <div id="dailyChallengeContent">
+                <!-- Aquí puedes mostrar el desafío diario -->
+                <p>¡Próximamente!</p>
+            </div>
+        </section>
+
+        <!-- Página: Unirme -->
+        <section id="pageUnirme" style="display:none;">
+            <h2>Unirme a un Challenge</h2>
+            <input type="text" id="challengeIdInput" placeholder="Enter Challenge ID">
+            <button id="joinChallengeBtn">Join Challenge</button>
+            <h2>Guess the Flavor</h2>
+            <input type="text" id="flavorInput" placeholder="Guess the flavor">
+            <button id="guessBtn">Guess</button>
+            <div id="livesDisplay" class="lives"></div>
+            <div id="messageDisplay" class="message"></div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

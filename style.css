@@ -1,0 +1,119 @@
+body {
+    background: #181818; /* Fondo oscuro */
+    color: #f5f5f5;      /* Texto claro */
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+h1 {
+    color: #ff6347;
+}
+
+.container {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    background: #ff8800;      /* Naranja no tan brillante */
+    color: #181818;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #cc6e00;      /* Naranja más oscuro al pasar el mouse */
+}
+
+input[type="text"], input, select {
+    background: #232323;
+    color: #f5f5f5;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #ff4500;
+}
+
+.challenge-id {
+    margin: 20px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.hearts {
+    font-size: 24px;
+    color: #ff6347;
+}
+
+.circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: conic-gradient(#ff6347 0%, #ffebcd 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.heart {
+    color: #ff8800; /* Corazones naranja */
+    filter: drop-shadow(0 0 2px #cc6e00);
+}
+
+.header, .footer, .game-section {
+    background: #232323; /* Secciones oscuras */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    background: #232323;
+    padding: 16px 0;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #ff8800;
+}
+
+.nav-btn {
+    background: #ff8800;
+    color: #181818;
+    border: none;
+    border-radius: 5px 5px 0 0;
+    padding: 10px 24px;
+    margin: 0 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.nav-btn.active,
+.nav-btn:hover {
+    background: #cc6e00;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .circle {
+        width: 150px;
+        height: 150px;
+    }
+
+    input[type="text"] {
+        width: 150px;
+    }
+
+    button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
